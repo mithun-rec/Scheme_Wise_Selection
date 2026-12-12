@@ -1,0 +1,10 @@
+{
+  "description": "A premium fintech signup experience that helps users create and access Nexora accounts to find, match with, and apply for financial opportunities.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
